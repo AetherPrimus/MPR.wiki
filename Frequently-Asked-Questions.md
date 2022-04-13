@@ -45,7 +45,7 @@
     Yes! We have a couple defaults you can use, or you can configure your own.
   - **Do you support native controls (Tank on GCN, Wiimote aiming on Trilogy)**
 
-    Yes! PrimeHack controls can be disabled in `Config` or with our default selector.
+    Yes! PrimeHack controls can be toggled off in `Config` or with our defaults selector.
   - **My mouse doesn't work! Left/Right moves the camera! (Wrong Gamecube version)**
 
     MPR and PrimeHack only supports Revision 0 and PAL of the GameCube releases.
