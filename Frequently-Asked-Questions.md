@@ -1,6 +1,6 @@
 **FREQUENTLY ASKED QUESTIONS**
 
-**Downloads**
+### **Downloads**
   - **Where do I find the download for MPR?**
     
     <https://github.com/AetherPrimus/MPR/releases/latest>
@@ -12,7 +12,7 @@
     See: <https://wii.guide/> or <https://wiiu.hacks.guide/#/vwii-modding>
 
 
-**Visual Glitches**  
+### **Visual Glitches**  
   - **When I start the game, I get a flickering prime logo/purple screen.**
 
     This usually caused by a Dual Core desync. Disabling Dual Core in your game properties will solve it, or enabling Synchronize GPU Thread will reduce it and maintain performance.
@@ -21,7 +21,7 @@
     This sometimes happens as your shader cache is generating and goes away after time. It can also be due to your Texture Cache Accuracy slider being set to `Fast`
 
 
-**Performance**
+### **Performance**
   - **The game stutters when I enter rooms.**
 
     This is usually caused by shader cache generation, but may also be due to not having `Prefetch Custom Textures` enabled.
@@ -36,7 +36,7 @@
     Much like the map, the water effects are poorly optimized for emulation, lag is common on here unfortunately.
 
 
-**Controls**
+### **Controls**
   - **How do I change visors? aka the + - Buttons don't work**
 
     By default on MKB, going into Scan Visor is `E + 2`. You can also enable the visor and beam menus in your controller configure screen, if on Wii.
@@ -54,8 +54,8 @@
     In your Controllers > Configure Window, under Camera.
 
 
-**Miscellaneous**
-  - **What platforms is this on?Can I use this on Android or Linux**
+### **Miscellaneous**
+  - **What platforms is this on? Can I use this on Android or Linux**
 
     Unfortunately the build MPR is based on to add some of it's enhanced graphics is broken on Linux at this time. Android is not officially supported.
   - **How do I use PrimeHack features such as FoV or Cheats.**
@@ -63,7 +63,7 @@
     Increased FoV is in the `PrimeHack GFX` tab of Graphics. Cheats are under `Tools > Cheats Manager`.
 
 
-**MPR Questions**  
+### **MPR Questions**  
   - **Why is MPR on ishiiruka? Can I use MPR on Qt/latest Dolphin for x feature.**
 
     MPR uses Ishiiruka for it's advanced Material Maps, Bump Maps and Cube Map textures. MPR would not look nearly as good without them.
