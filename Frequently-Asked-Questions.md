@@ -52,7 +52,7 @@
 
 
 **Miscellaneous**
-  - **What platforms is this on? aka Can I use this on Android or Linux**
+  - **What platforms is this on?Can I use this on Android or Linux**
 
     Unfortunately the build MPR is based on to add some of it's enhanced graphics is broken on Linux at this time. Android is not officially supported.
   - **How do I use PrimeHack features such as FoV or Cheats.**
