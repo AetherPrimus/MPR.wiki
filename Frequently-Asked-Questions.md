@@ -72,7 +72,7 @@
     You can customise your HUD under the MPR window, in the HUD options.
   - **Can I use this with another texture pack? (e.g HD MKB Hud)**
 
-    This isn't officially supported right now, though you may try.
+    Yes. Textures in your `Load` folder will **override** MPR's textures.
   - **How big is the download?**
 
     PHAZE 1 is 1.5GB.
